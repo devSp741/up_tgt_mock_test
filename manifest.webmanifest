@@ -1,0 +1,19 @@
+{
+  "name": "UP TGT गणित — मॉक टेस्ट",
+  "short_name": "TGT मॉक टेस्ट",
+  "description": "UP TGT गणित (विषय कोड-07) पूर्ण-लंबाई मॉक टेस्ट — 125 प्रश्न, उत्तर व हल सहित",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1f4e79",
+  "background_color": "#f3f6fa",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
